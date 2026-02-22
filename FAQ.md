@@ -429,7 +429,7 @@ See [Permissions](Permissions) page.
 - ⚙️ Visit [Configuration](Configuration) for settings
 - 🔐 Read [Permissions](Permissions) for access control
 - 🔧 Use [Troubleshooting](Troubleshooting) for problems
-- 💬 Contact on Discord: [[Your Discord Link](https://discord.com/invite/TAfvqj2HBV)]
+- 💬 Contact on Discord: [[Discord Link](https://discord.com/invite/TAfvqj2HBV)]
 
 ---
 
